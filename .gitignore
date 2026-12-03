@@ -1,0 +1,10 @@
+.env
+*.env
+venv/
+__pycache__/
+*.pyc
+chroma_db/
+temp_*.pdf
+node_modules/
+.next/
+.DS_Store
